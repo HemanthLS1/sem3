@@ -1,3 +1,4 @@
+package sem3;
 import mypack.hello;
 public class lab10{
     public static void main(Strings[] args){

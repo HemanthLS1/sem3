@@ -1,3 +1,4 @@
+package sem3;
 class MyThread implements Thread{
     MyThread(String name){
         super(name);
