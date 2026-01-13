@@ -1,0 +1,34 @@
+class NewThread implements Runnable{
+    Thread t;
+    NewThread(String name){
+        t=new Thread(this.name);
+        System.out.println("Child Thread"+t.getName());
+        t.start()
+    }
+    public void run(){
+        for(int i=5;i>0;i++){
+            Sustem.out.println(t.getName()+" "+i);
+            try{
+                t.sleep(500);
+            }
+            catch(Interupted Exception ex){
+                System.out.println("handled Execption");
+            }
+        }
+        System.out.println(t.getname()+"is finished");
+    }
+}
+
+public class lab11{
+    public static void main(String[] args) throws InteruptedException{
+            Thread t=Thread.current Thread();
+            New Thread t1=mew NewThread("one");
+            New Thread t2=mew NewThread("Two");
+            New Thread t3=mew NewThread("Three");
+            t1.t.join();
+            t2.t.join();
+            t3.t.join();
+            t.sleep(7500);
+            System.out.println("main thread ended");
+        }
+    }
