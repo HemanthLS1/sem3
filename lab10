@@ -1,4 +1,4 @@
-oackage mypack;
+package mypack;
 public class hello{
     public display(){
         System.out.println("hello world");
@@ -8,7 +8,7 @@ public class hello{
     }
 }
 
-impport mypack.hello;
+import mypack.hello;
 public class lab10{
     public static void main(Strings[] args){
         hello.sum(5,7);
