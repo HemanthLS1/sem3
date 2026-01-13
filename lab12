@@ -16,6 +16,7 @@ class MyThread implements Thread{
             }
         }
         System.out.println(t.getname()+"is finished");
+        
     }
 }
 
